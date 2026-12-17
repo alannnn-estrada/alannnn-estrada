@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Alann Estrada, full-stack developer working on apps, DevOps and AI tooling" src="assets/banner-light.svg" width="100%">
+  <img alt="Alann Estrada, full-stack developer focused on web, mobile and security" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -31,9 +31,10 @@ I handle tickets and build features for clients (web and mobile apps, REST APIs,
 | | |
 |---|---|
 | **Web** | TypeScript, Vue, Nuxt, React, Next.js, Astro, Tailwind CSS |
-| **Mobile and desktop** | Flutter, React Native, Ionic, Electron |
 | **Backend** | PHP, Laravel, Node.js, Python, Go, Dolibarr |
+| **Mobile and desktop** | Flutter, React Native, Ionic, Electron |
+| **Security** | Access control and permissions, JWT, data encryption, code review, adversarial testing |
+| **AI and automation** | Claude Code, Codex, agy, OpenCode, Ollama, n8n |
 | **Data** | PostgreSQL, MySQL, Redis, Supabase, Turso |
 | **Infrastructure and testing** | Docker, Podman, Kubernetes, Nginx, GitHub Actions, Playwright |
-| **AI and automation** | Claude Code, Codex, agy, OpenCode, Ollama, n8n |
 | **Games (hobby)** | Unity (C#), Unreal Engine (C++) |
