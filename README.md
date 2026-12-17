@@ -9,7 +9,7 @@
   <a href="mailto:alannnn.estrada@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-16213e?style=for-the-badge"></a>
 </p>
 
-I handle tickets and build features for clients (web and mobile apps, REST APIs, ERP, sometimes hardware), take on freelance projects, and study Computer Systems Engineering. Certified technician from CECyTEM. Based in Mexico City.
+I handle tickets and build features for clients (web and mobile apps, REST APIs, ERP, sometimes hardware), take on freelance projects, and study Computer Systems Engineering. Programming technician (CECyTEM) with over 3 years in the industry and about 6 writing code. Based in Mexico City.
 
 - **AI:** I work with Claude, Codex, agy, OpenCode and Ollama. I have built internal pull request review bots for GitHub, design skills for Claude and n8n automations.
 - **Team:** Kanban.
