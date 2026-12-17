@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Alann Estrada, full-stack developer">
+  <rect width="900" height="220" rx="12" fill="#111a30"/>
+  <path d="M78 46H48v128h30M822 46h30v128h-30" fill="none" stroke="#9db1ff" stroke-width="10"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="108" font-size="56" font-weight="800" fill="#e9edf7">Alann Estrada</text>
+    <text x="450" y="152" font-size="23" fill="#aab3ca">Full-stack developer building apps, tools and games</text>
+  </g>
+</svg>
