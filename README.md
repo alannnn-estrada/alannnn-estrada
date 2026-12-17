@@ -1,6 +1,6 @@
 # Alann Estrada
 
-Desarrollador Full Stack en Ciudad de México. Construyo apps, herramientas y juegos.
+Desarrollador Full Stack en Ciudad de México y consultor desarrollador en KSH. Construyo apps, herramientas y juegos.
 
 **[Portafolio](https://alann-estrada.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/alann-estrada-/) · [alannnn.estrada@gmail.com](mailto:alannnn.estrada@gmail.com)
 
@@ -17,7 +17,8 @@ Desarrollador Full Stack en Ciudad de México. Construyo apps, herramientas y ju
 
 ## Stack
 
-**Web:** TypeScript, React, Next.js, Vue, Astro, Tailwind CSS  
-**Móvil y escritorio:** Flutter, React Native, Electron  
-**Backend y datos:** PHP, Laravel, Node.js, Python, MySQL, PostgreSQL  
+**Web:** TypeScript, Vue, Nuxt, React, Next.js, Astro, Tailwind CSS  
+**Móvil y escritorio:** Flutter, React Native, Ionic, Electron  
+**Backend y datos:** PHP, Laravel, Node.js, Python, Go, PostgreSQL, MySQL, Redis  
+**Infraestructura y pruebas:** Docker, Podman, Kubernetes, Nginx, GitHub Actions, Playwright  
 **Juegos:** Unity (C#), Unreal Engine (C++)
