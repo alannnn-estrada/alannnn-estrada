@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Alann Estrada, full-stack developer building apps, tools and games" src="assets/banner-light.svg" width="100%">
+  <img alt="Alann Estrada, full-stack developer working on apps, DevOps and AI tooling" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -9,7 +9,11 @@
   <a href="mailto:alannnn.estrada@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-16213e?style=for-the-badge"></a>
 </p>
 
-I work as a junior developer consultant at **KSH** (web and mobile apps, REST APIs, ERP), take on freelance projects, and study Computer Systems Engineering. Based in Mexico City.
+I handle tickets and build features for clients (web and mobile apps, REST APIs, ERP, sometimes hardware), take on freelance projects, and study Computer Systems Engineering. Certified technician from CECyTEM. Based in Mexico City.
+
+- **AI:** I work with Claude, Codex, agy, OpenCode and Ollama. I have built internal pull request review bots for GitHub, design skills for Claude and n8n automations.
+- **Team:** Kanban.
+- **Interests:** security and how systems work underneath. Games are my hobby.
 
 ## Featured projects
 
@@ -20,7 +24,7 @@ I work as a junior developer consultant at **KSH** (web and mobile apps, REST AP
 | **[lazydocker-tray](https://github.com/alannnn-estrada/lazydocker-tray)** | Docker status in the system tray, one click away from lazydocker | Python, PySide6 |
 | **[SlideSyncollection](https://github.com/alannnn-estrada/slidesyncollection)** ([demo](https://slidesyncollection.vercel.app)) | Live classroom presentations with polls and reactions | Next.js, Supabase |
 | **Horarify** (private) | School organizer with encrypted Google Drive sync | Flutter |
-| **Live at Nine** (private) | Game made for the Epic AI MegaJam 2026 | Unreal Engine, C++ |
+| **prgen** (private) | Writes pull requests and commits and reviews code from the terminal | Go, Ollama |
 
 ## Stack
 
@@ -31,4 +35,5 @@ I work as a junior developer consultant at **KSH** (web and mobile apps, REST AP
 | **Backend** | PHP, Laravel, Node.js, Python, Go, Dolibarr |
 | **Data** | PostgreSQL, MySQL, Redis, Supabase, Turso |
 | **Infrastructure and testing** | Docker, Podman, Kubernetes, Nginx, GitHub Actions, Playwright |
-| **Games** | Unity (C#), Unreal Engine (C++) |
+| **AI and automation** | Claude Code, Codex, agy, OpenCode, Ollama, n8n |
+| **Games (hobby)** | Unity (C#), Unreal Engine (C++) |
